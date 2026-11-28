@@ -1,0 +1,28 @@
+# BoeingBus
+
+BoeingBus adalah layanan pemesanan tiket bus antarkota dari PT. Boeing Transport Nusantara. Duta Maharitas adalah armada perusahaan mitra di bawah kepemilikan yang sama dan ditampilkan untuk kebutuhan sewa armada.
+
+## Layanan
+- Pencarian jadwal bus antarkota.
+- Pemesanan tiket dengan konfirmasi operator.
+- Pembayaran QRIS statis melalui konfirmasi operator.
+- Pembayaran QRIS online melalui Midtrans.
+- Kode booking dan verifikasi boarding oleh petugas terminal.
+- Sewa armada Duta Maharitas untuk rombongan, perusahaan, dan acara.
+
+## Halaman Utama
+- Beranda: /
+- Daftar jadwal: /schedules
+- Promosi sewa Duta Maharitas: /#maharitas
+- Penumpang cukup menunjukkan kode booking kepada petugas saat keberangkatan.
+
+## Kontak
+- Operator: +62 811-5932-300
+- Alamat: 10 Jl. Soekarno Hatta, Gn. Samarinda, Kec. Balikpapan Utara, Kota Balikpapan, Kalimantan Timur
+- Instagram: https://www.instagram.com/boeingbus_balikpapan_samarinda
+
+## Catatan untuk Agen
+- Rute dan ketersediaan kursi harus diambil dari jadwal aktif di situs.
+- Harga dan jadwal dapat berubah; gunakan data terbaru dari halaman /schedules.
+- Jangan meminta atau menampilkan data pemesan tanpa kode booking yang valid.
+- Halaman /dashboard, /ticket, /api, dan /signin bukan halaman publik.

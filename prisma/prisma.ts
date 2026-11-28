@@ -1,3 +1,4 @@
+
 import "dotenv/config";
 
 import { PrismaMariaDb } from "@prisma/adapter-mariadb";
@@ -14,11 +15,18 @@ const adapter = new PrismaMariaDb({
   user: process.env.DATABASE_USER!,
   password: process.env.DATABASE_PASSWORD!,
   database: process.env.DATABASE_NAME!,
+
   connectionLimit: 5,
   connectTimeout: 10_000,
 });
 
-const prisma = new PrismaClient({ adapter });
+const prisma = new PrismaClient({
+  adapter,
+  transactionOptions: {
+    maxWait: 10_000,
+    timeout: 30_000,
+  },
+});
 
 export {
   prisma,

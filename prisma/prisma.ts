@@ -17,14 +17,14 @@ const adapter = new PrismaMariaDb({
   database: process.env.DATABASE_NAME!,
 
   connectionLimit: 5,
-  connectTimeout: 10_000,
+  connectTimeout: 30_000,
 });
 
 const prisma = new PrismaClient({
   adapter,
   transactionOptions: {
-    maxWait: 10_000,
-    timeout: 30_000,
+    maxWait: 15_000,
+    timeout: 60_000,
   },
 });
 

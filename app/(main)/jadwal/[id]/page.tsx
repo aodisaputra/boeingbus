@@ -69,6 +69,7 @@ type QrisInfo = {
   expiryTime: string
   grossAmount: number
   transactionId: string
+  actionUrl?: string;
 }
 
 type PaymentInfo = {

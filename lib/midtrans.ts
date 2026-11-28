@@ -74,6 +74,7 @@ export type QrisChargeResponse = {
   qrString: string;
   qrCodeUrl: string;
   expiryTime?: string;
+  actionUrl?: string;
 };
 
 /**

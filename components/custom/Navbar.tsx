@@ -173,7 +173,7 @@ export default function Navbar() {
                 <Link
                   href="/#cari-jadwal"
                   onClick={() => setOpen(false)}
-                  className="mt-3 flex min-h-11 items-center justify-center rounded-xl bg-green-700 px-4 text-center text-sm font-semibold text-white transition hover:bg-green-800"
+                  className="mt-3 flex min-h-11 items-center justify-center rounded-xl bg-black px-4 text-center text-sm font-semibold text-white transition hover:bg-green-800"
                 >
                   Pesan Tiket
                 </Link>

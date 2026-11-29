@@ -25,6 +25,8 @@ import {
   Ticket,
   UserCheck,
   Users,
+  ExternalLink,
+  Navigation,
 } from "lucide-react";
 import { toast } from "sonner";
 import { useFetch } from "@/hooks/useFetch";
@@ -194,7 +196,7 @@ export default function LandingPage() {
         {/* HERO */}
         <section
           id="beranda"
-          className="relative overflow-hidden border-b border-gray-100 bg-gradient-to-b from-green-50/70 via-white to-white"
+          className="relative isolate overflow-hidden border-y border-gray-200 bg-gradient-to-b from-green-50/60 via-white to-white"
         >
           <SectionGlow variant="mixed" />
 
@@ -223,7 +225,54 @@ export default function LandingPage() {
                 kepada Kernet saat keberangkatan.
               </p>
 
-              <div className="mt-7 flex flex-col gap-2 min-[420px]:flex-row min-[420px]:flex-wrap min-[420px]:items-center min-[420px]:gap-3">
+              {/* TITIK KUMPUL - DI ATAS TOMBOL */}
+              <div className="mt-6 border-y border-gray-200 py-4">
+                <div className="flex items-start gap-3">
+                  <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-green-700" />
+
+                  <div className="min-w-0 flex-1">
+                    <p className="text-xs font-medium text-gray-500">
+                      Titik Kumpul Keberangkatan
+                    </p>
+
+                    <h3 className="mt-1 text-sm font-semibold text-gray-900 sm:text-base">
+                      Terminal Bus Batu Ampar
+                    </h3>
+
+                    <p className="mt-1 text-xs text-gray-500">
+                      -1.219700, 116.856665
+                    </p>
+
+                    <div className="mt-3 flex flex-wrap items-center gap-3">
+                      <a
+                        href="https://www.google.com/maps/search/?api=1&query=-1.219700%2C116.856665"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex min-h-9 items-center gap-1.5 rounded-lg border border-gray-200 px-3 py-2 text-xs font-semibold text-gray-700 transition hover:border-green-300 hover:bg-green-50"
+                      >
+                        <MapPin className="h-3.5 w-3.5 text-green-700" />
+                        Lihat Lokasi
+                        <ExternalLink className="h-3 w-3" />
+                      </a>
+
+                      <a
+                        href="https://www.google.com/maps/dir/?api=1&destination=-1.219700%2C116.856665"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex min-h-9 items-center gap-1.5 text-xs font-semibold text-green-700 transition hover:text-green-900"
+                      >
+                        <Navigation className="h-3.5 w-3.5" />
+                        Petunjuk Arah
+                        <ExternalLink className="h-3 w-3" />
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              {/* END TITIK KUMPUL */}
+
+              {/* TOMBOL CTA */}
+              <div className="mt-5 flex flex-col gap-2 min-[420px]:flex-row min-[420px]:flex-wrap min-[420px]:items-center min-[420px]:gap-3">
                 <motion.a
                   {...CTA_MOTION}
                   href="#cari-jadwal"
@@ -232,18 +281,18 @@ export default function LandingPage() {
                   <Search className="h-4 w-4" />
                   Cari Jadwal
                 </motion.a>
+
                 <motion.a
                   {...CTA_MOTION}
                   href={primaryWhatsAppUrl}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl border border-gray-200 bg-white px-5 py-3 text-sm font-semibold text-gray-800 transition hover:border-green-300 hover:bg-green-50 min-[420px]:w-auto"
                 >
                   <Headphones className="h-4 w-4 text-green-700" />
                   Tanya Operator
                 </motion.a>
               </div>
-
             </motion.div>
 
             <motion.div
@@ -253,6 +302,7 @@ export default function LandingPage() {
               className="relative"
             >
               <div className="absolute -inset-3 rounded-[2rem] bg-gradient-to-tr from-green-600/15 via-transparent to-red-400/10 blur-2xl" />
+
               <div className="relative overflow-hidden rounded-[2rem] border border-white/70 bg-white shadow-2xl shadow-green-900/10">
                 <Image
                   src="/assets/images/bb_unit.jpeg"
@@ -262,6 +312,7 @@ export default function LandingPage() {
                   priority
                   className="h-[240px] w-full object-cover min-[380px]:h-[300px] sm:h-[380px] lg:h-[460px]"
                 />
+
                 <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent p-5 text-white">
                   <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-white/70">
                     Armada BoeingBus

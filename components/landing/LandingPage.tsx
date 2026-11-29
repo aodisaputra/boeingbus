@@ -250,7 +250,7 @@ export default function LandingPage() {
                         rel="noopener noreferrer"
                         className="inline-flex min-h-9 items-center gap-1.5 rounded-lg border border-gray-200 px-3 py-2 text-xs font-semibold text-gray-700 transition hover:border-green-300 hover:bg-green-50"
                       >
-                        <MapPin className="h-3.5 w-3.5 text-green-700" />
+                        <MapPin className="h-3.5 w-3.5 bg-white text-green-700" />
                         Lihat Lokasi
                         <ExternalLink className="h-3 w-3" />
                       </a>
